@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Distance – Running Pace Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>Running Pace Calculator</h2>
+
+    <nav class="site-nav">
+        <a href="index.html">Pace / Speed</a>
+        <a href="custom-distance.html" class="active">Custom Distance</a>
+    </nav>
+
+    <div class="calc-card">
+        <div class="field">
+            <label class="result-label">Distance:</label>
+            <div class="input-row">
+                <input type="text" id="distance" inputmode="decimal" placeholder="21.1" oninput="calculate()">
+                <span class="unit">km</span>
+            </div>
+        </div>
+
+        <div class="field">
+            <label class="result-label">Pace:</label>
+            <div class="input-row">
+                <input type="number" id="a-min" inputmode="numeric" min="0" max="59" placeholder="5" oninput="onPaceChange()">
+                <span class="sep">:</span>
+                <input type="number" id="a-sec" inputmode="numeric" min="0" max="59" placeholder="30" oninput="onPaceChange()">
+                <span class="unit">min/km</span>
+            </div>
+        </div>
+
+        <div class="field">
+            <label class="result-label">Speed:</label>
+            <div class="input-row">
+                <input type="text" id="b-speed" inputmode="decimal" placeholder="10.9" oninput="onSpeedChange()">
+                <span class="unit">km/h</span>
+            </div>
+        </div>
+
+        <div class="result-box">
+            <div>
+                <span class="result-label">Finish time:</span>
+                <span class="result-value" id="custom-result"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="custom-distance.js"></script>
+</body>
+
+</html>

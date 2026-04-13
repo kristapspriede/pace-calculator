@@ -1,0 +1,80 @@
+:root {
+  --primary-color: #FFF5B8;
+  --secondary-color: #CBBD93;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Helvetica, sans-serif;
+  background-color: var(--primary-color);
+  padding: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.result-label {
+    font-size: 1.2rem;
+}
+
+.site-nav {
+    display: flex;
+    margin: 1rem 0;
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: black;
+    padding: 0.6rem 1rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+}
+
+.site-nav a:hover {
+    background-color: var(--secondary-color);
+}
+
+.site-nav a.active {
+    color: #000;
+    background-color: var(--secondary-color);
+}
+
+input {
+    background-color: var(--primary-color);
+    border: 1px solid var(--secondary-color);
+    padding: 0.5rem 0.75rem;
+    min-height: 44px;
+    font-size: 1rem;
+    width: 5rem;
+}
+
+input:focus-visible {
+    background-color: var(--primary-color);
+    border: 1px solid var(--secondary-color);
+    padding: 0.5rem 0.75rem;
+    outline: 0;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.result-box div, .field {
+    padding: 1rem 0;
+}
+
+.result-value {
+    letter-spacing: 1px;
+}
+
+::placeholder {
+    opacity: 0.25;
+}
